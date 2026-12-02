@@ -31,3 +31,4 @@ Welcome to my Rust learning repository! Here I am tracking my progress as I read
 | :--- | :--- |
 | [01_hello_world](./hello_world) | My first Rust program. Prints "Hello, world!" to the console. |
 | [02_guess_game](./guess_game) | My second Rust program. Simple game in the console. |
+| [03_variables](./variables) | My third Rust program. Variables in Rust. |
