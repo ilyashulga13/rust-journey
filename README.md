@@ -6,7 +6,7 @@ Welcome to my Rust learning repository! Here I am tracking my progress as I read
 
 - [x] **Ch 1:** Getting Started (Hello World)
 - [x] **Ch 2:** Programming a Guessing Game
-- [ ] **Ch 3:** Common Programming Concepts
+- [x] **Ch 3:** Common Programming Concepts
 - [ ] **Ch 4:** Understanding Ownership
 - [ ] **Ch 5:** Using Structs to Structure Related Data
 - [ ] **Ch 6:** Enums and Pattern Matching
@@ -27,9 +27,11 @@ Welcome to my Rust learning repository! Here I am tracking my progress as I read
 
 ## 🛠 Projects Built
 
-| Project | Description |
-| :--- | :--- |
-| [01_hello_world](./hello_world) | My first Rust program. Prints "Hello, world!" to the console. |
-| [02_guess_game](./guess_game) | My second Rust program. Simple game in the console. |
-| [03_variables](./variables) | My third Rust program. Variables in Rust. |
-| [04_functions](./functions) | My fourth Rust program. Functions in Rust. |
+| Project                         | Description                                                                                             |
+| :------------------------------ | :------------------------------------------------------------------------------------------------------ |
+| [01_hello_world](./hello_world) | My first Rust program. Prints `"Hello, world!"` to the console.                                         |
+| [02_guess_game](./guess_game)   | A CLI number guessing game using the `rand` crate and user input.                                       |
+| [03_variables](./variables)     | Exploring variables, mutability (`mut`), constants, and shadowing.                                      |
+| [04_functions](./functions)     | Defining functions, passing parameters, and working with statements vs. expressions.                    |
+| [05_branches](./branches)       | Control flow using `if`, `else if`, `else`, and assigning values from conditional expressions.          |
+| [06_loop](./loop)               | Repeating code with `loop`, `while`, and `for`, plus returning values from loops and using loop labels. |
