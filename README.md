@@ -35,3 +35,6 @@ Welcome to my Rust learning repository! Here I am tracking my progress as I read
 | [04_functions](./functions)     | Defining functions, passing parameters, and working with statements vs. expressions.                    |
 | [05_branches](./branches)       | Control flow using `if`, `else if`, `else`, and assigning values from conditional expressions.          |
 | [06_loop](./loop)               | Repeating code with `loop`, `while`, and `for`, plus returning values from loops and using loop labels. |
+| [07_temperature](./temperature) | Chapter 3 practice: Converting temperatures between Fahrenheit and Celsius.                             |
+| [08_fibonacci](./fibonacci)     | Chapter 3 practice: Interactive CLI generator for the $n$-th Fibonacci number using `u128` and `loop`.  |
+| [09_twelve_days](./twelve_days) | Chapter 3 practice: Printing the lyrics to _"The Twelve Days of Christmas"_ using arrays and loops.     |
