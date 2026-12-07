@@ -3,16 +3,22 @@ use std::io;
 fn main() {
     println!("Enter the Fibonacci number index (n):");
 
-    let mut n = String::new();
+    let mut input = String::new();
 
     io::stdin()
-        .read_line(&mut n)
+        .read_line(&mut input)
         .expect("Failed to read line!");
 
-    
+    let n: u32 = input
+        .trim()
+        .parse()
+        .expect("Please enter a positive integer!");
+
+    let result = finobachi(n);
+    println!("The {n}th Fibonacci number is: {result}")
 }
 
-fn finobachi(n: u32) -> u32 {
+fn finobachi(n: u32) -> u128 {
     if n == 0 {
         return 0;
     }
