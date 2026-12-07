@@ -1,21 +1,34 @@
 use std::io;
 
 fn main() {
-    println!("Enter the Fibonacci number index (n):");
+    loop {
+        clearscreen::clear().unwrap();
+        println!("Enter the Fibonacci number index (n):");
+    
+        let mut input = String::new();
+    
+        io::stdin()
+            .read_line(&mut input)
+            .expect("Failed to read line!");
+    
+        let t_input = input.trim();
 
-    let mut input = String::new();
+        if t_input == "q" {
+            break;
+        }
+        
+        let n: u32 = match t_input.parse() {
+            Ok(n) => n,
+            Err(_) => continue,
+        };
+        
+        let result = finobachi(n);
+        println!("The {n}th Fibonacci number is: {result}");
 
-    io::stdin()
-        .read_line(&mut input)
-        .expect("Failed to read line!");
+        println!("Press Enter to continue...");
 
-    let n: u32 = input
-        .trim()
-        .parse()
-        .expect("Please enter a positive integer!");
-
-    let result = finobachi(n);
-    println!("The {n}th Fibonacci number is: {result}")
+        io::stdin().read_line(&mut String::new()).unwrap();
+    }
 }
 
 fn finobachi(n: u32) -> u128 {
