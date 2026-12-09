@@ -17,4 +17,4 @@ cargo run
 ## Progress
 
 - [x] Initialize project (`cargo new`)
-- [ ] Print song lyrics using loops
+- [x] Print song lyrics using loops
