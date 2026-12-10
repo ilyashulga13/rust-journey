@@ -4,7 +4,7 @@ A learning project from Chapter 3 (_Control Flow_) of [The Rust Programming Lang
 
 ## Description
 
-A CLI program that prints the lyrics to the Christmas carol _"The Twelve Days of Christmas"_, taking advantage of the repetition in the song using loops and arrays.
+A CLI program that prints the lyrics to the Christmas carol _"The Twelve Days of Christmas"_, taking advantage of the repetition in the song using loops and arrays!
 
 ## Usage
 
