@@ -1,6 +1,6 @@
 # The Twelve Days of Christmas
 
-A learning project from Chapter 3 (_Control Flow_) of [The Rust Programming Language](https://rust-lang.org).
+A learning project from Chapter 3 (_Control Flow_) of [The Rust Programming Language](https://rust-lang.org)
 
 ## Description
 
