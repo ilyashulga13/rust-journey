@@ -7,7 +7,7 @@ Welcome to my Rust learning repository! Here I am tracking my progress as I read
 - [x] **Ch 1:** Getting Started (Hello World)
 - [x] **Ch 2:** Programming a Guessing Game
 - [x] **Ch 3:** Common Programming Concepts
-- [ ] **Ch 4:** Understanding Ownership
+- [x] **Ch 4:** Understanding Ownership
 - [ ] **Ch 5:** Using Structs to Structure Related Data
 - [ ] **Ch 6:** Enums and Pattern Matching
 - [ ] **Ch 7:** Managing Growing Projects with Packages, Crates, and Modules
